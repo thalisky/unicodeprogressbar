@@ -8,9 +8,9 @@ registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
 exclude = ["**"]
 include = [
-    "model.project.json",
-    "src",
-    "src/**",
+    "unicodeprogressbar",
+    "unicodeprogressbar/**",
+    "README.md",
     "LICENSE",
     "wally.toml",
 ]
